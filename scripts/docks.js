@@ -5,7 +5,7 @@ export const DockList = () => {
 
     let docksHTML = "<ul>"
 
-    docks.forEach(dock => docksHTML += `<li data-id="${dock.id}" data-capacity="${dock.capacity}>${dock.location}</li>`)
+    docks.forEach(dock => docksHTML += `<li data-id="${dock.id}" data-capacity="${dock.volume}>${dock.location}</li>`)
 
     docksHTML += `</ul>`
 
