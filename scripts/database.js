@@ -20,3 +20,7 @@ const database = {
 export const getDocks = () => {
     return database.docks
 }
+
+export const getHaulers = () => {
+    return database.haulers
+}
