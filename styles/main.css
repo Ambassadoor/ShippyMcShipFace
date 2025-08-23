@@ -1,6 +1,30 @@
+body {
+    background-color: rgb(98, 128, 219);
+}
+
 main {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     ;
+}
+
+section {
+    border: dotted 1px white;
+    padding: 10px;
+    flex-grow: 1;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    padding: 2px;
+    background-color: white;
+    margin: 5px;
 }
