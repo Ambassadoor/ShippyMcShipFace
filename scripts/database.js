@@ -13,6 +13,18 @@ const database = {
         { id: 5, name: "MSC Oscar", dock: 3},
         { id: 6, name: "Maersk Mc-Kinney Moller", dock: 1},
         { id: 7, name: "HMM Algeciras", dock: 4},
+    ], 
+    shippingShips: [
+    { id: 1, name: "Esso Atlantic", carrier: 3 },
+    { id: 2, name: "Prairial", carrier: 6 },
+    { id: 3, name: "Palais Royal", carrier: 2 },
+    { id: 4, name: "Rivoli", carrier: 5 },
+    { id: 5, name: "Champs Élysée", carrier: 1 },
+    { id: 6, name: "Ever Ace", carrier: 7 },
+    { id: 7, name: "Nissei Maru", carrier: 4 },
+    { id: 8, name: "MSC Gülsün", carrier: 2 },
+    { id: 9, name: "HMM Rotterdam", carrier: 5 },
+    { id: 10, name: "CMA CGM Trocadero", carrier: 1 },
     ]
 }
 
@@ -23,4 +35,8 @@ export const getDocks = () => {
 
 export const getHaulers = () => {
     return database.haulers
+}
+
+export const getShippingShips = () => {
+    return database.shippingShips
 }
