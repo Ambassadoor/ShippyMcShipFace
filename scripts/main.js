@@ -1,0 +1,13 @@
+import { ShippingShipsList } from "./shippingShips.js";
+import { HaulerList } from "./haulers.js";
+import { DockList } from "./docks.js";
+
+
+const shipsContainer = document.querySelector(".Ships")
+const haulerContainer = document.querySelector(".Haulers")
+const dockContainer = document.querySelector(".Docks")
+
+shipsContainer.innerHTML = ShippingShipsList();
+haulerContainer.innerHTML = HaulerList();
+dockContainer.innerHTML = DockList();
+

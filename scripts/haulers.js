@@ -5,7 +5,7 @@ export const HaulerList = () => {
 
     let haulersHTML = '<uL>';
 
-    haulers.forEach(hauler => haulersHTML += `<li data-id="${hauler.id} data-dock="${hauler.dock}">${hauler.name}</li>`)
+    haulers.forEach(hauler => haulersHTML += `<li data-id="${hauler.id}" data-dock="${hauler.dock}">${hauler.name}</li>`)
 
     haulersHTML += "</ul>"
 

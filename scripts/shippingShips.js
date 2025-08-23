@@ -5,7 +5,7 @@ export const ShippingShipsList = () => {
 
     let shippingShipsHTML = `<ul>`
 
-    shippingShips.forEach(ship => shippingShipsHTML += `<li data-id="${ship.id} data-carrier="${ship.carrier}>${ship.name}</li>`)
+    shippingShips.forEach(ship => shippingShipsHTML += `<li data-id="${ship.id}" data-carrier="${ship.carrier}">${ship.name}</li>`)
 
     shippingShipsHTML += `</ul>`
 
