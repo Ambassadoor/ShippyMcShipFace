@@ -1,4 +1,5 @@
 import { getHaulers } from "./database.js"
+import { getShippingShips } from "./database.js";
 
 export const HaulerList = () => {
     const haulers = getHaulers()
@@ -8,4 +9,16 @@ export const HaulerList = () => {
     haulers.forEach(hauler => haulersHTML += `<p class="list_item" data-type="hauler" data-id="${hauler.id}" data-dock="${hauler.dock}">${hauler.name}</p>`)
 
     return haulersHTML
+}
+
+export const handleHaulerClick = (e) => {
+    const target = e.target
+    
+    if (target.dataset.type === "hauler") {
+
+        const ships = getShippingShips()
+
+        const count = ships.filter(ship => ship.carrier === Number(target.dataset.id)).length
+        window.alert(`This ship is carrying ${count} ships.`)
+    }
 }

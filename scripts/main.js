@@ -1,5 +1,5 @@
 import { ShippingShipsList } from "./shippingShips.js";
-import { HaulerList } from "./haulers.js";
+import { HaulerList, handleHaulerClick } from "./haulers.js";
 import { DockList } from "./docks.js";
 
 
@@ -11,3 +11,4 @@ shipsContainer.innerHTML = ShippingShipsList();
 haulerContainer.innerHTML = HaulerList();
 dockContainer.innerHTML = DockList();
 
+document.addEventListener("click", handleHaulerClick)
