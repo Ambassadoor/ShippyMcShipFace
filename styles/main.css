@@ -1,5 +1,8 @@
+
+
 body {
-    background-color: rgb(98, 128, 219);
+    background-color: #89b9e7;
+    font-family: "Montserrat"
 }
 
 main {
@@ -10,21 +13,19 @@ main {
 }
 
 section {
-    border: dotted 1px white;
+    border: dotted 3px white;
     padding: 10px;
     flex-grow: 1;
     margin: 20px;
     display: flex;
     flex-direction: column;
-    align-items: left;
 }
 
-ul {
-    list-style-type: none;
-}
-
-li {
-    padding: 2px;
+.list_item {
     background-color: white;
+    padding: 2px;
+    border-radius: 4px;
     margin: 5px;
 }
+
+
