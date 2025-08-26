@@ -1,9 +1,9 @@
 const database = {
     docks: [
-        { id: 1, location: "Shanghai, China", volume: "43.5" },
-        { id: 2, location: "Busan, South Korea", volume: "21.6" },
-        { id: 3, location: "Rotterdam, The Netherlands", volume: "14.35" },
-        { id: 4, location: "Antwerp, Belgium", volume: "12.04" }
+    { id: 1, location: "Shanghai, China", volume: "43.5" },
+    { id: 2, location: "Busan, South Korea", volume: "21.6" },
+    { id: 3, location: "Rotterdam, The Netherlands", volume: "14.35" },
+    { id: 4, location: "Antwerp, Belgium", volume: "12.04" }
     ],
     haulers: [
         { id: 1, name: "Pioneering Spirit", dock: 2},
@@ -25,6 +25,17 @@ const database = {
     { id: 8, name: "MSC Gülsün", carrier: 2 },
     { id: 9, name: "HMM Rotterdam", carrier: 5 },
     { id: 10, name: "CMA CGM Trocadero", carrier: 1 },
+    ], 
+    dockHaulerContracts: [
+        { dockId: 1, haulerId: 2 },
+        { dockId: 1, haulerId: 5 },
+        { dockId: 1, haulerId: 7 },
+        { dockId: 2, haulerId: 1 },
+        { dockId: 2, haulerId: 3 },
+        { dockId: 3, haulerId: 4 },
+        { dockId: 3, haulerId: 6 },
+        { dockId: 4, haulerId: 2 },
+        { dockId: 4, haulerId: 7 }
     ]
 }
 
@@ -39,4 +50,8 @@ export const getHaulers = () => {
 
 export const getShippingShips = () => {
     return database.shippingShips
+}
+
+export const getContracts = () => {
+    return database.dockHaulerContracts
 }

@@ -1,5 +1,6 @@
 import { getDocks } from "./database.js";
 import { getHaulers } from "./database.js";
+import { getContracts } from "./database.js";
 
 
 export const DockList = () => {
@@ -26,8 +27,9 @@ export const handleDockClick = (e) => {
     
     if (target.dataset.type === "dock") {
         const haulers = getHaulers()
+        const contracts = getContracts().filter(contract => contract.dockId === Number(target.dataset.id))
 
-        const docked = haulers.filter(hauler => hauler.dock === Number(target.dataset.id)).map(hauler => hauler.name)
+        const docked = haulers.filter(hauler => hauler.dock === Number(target.dataset.id) && contracts.find(contract => contract.haulerId === hauler.id)).map(hauler => hauler.name)
 
         window.alert(`The ${target.dataset.location} dock is currently unloading ${docked.length? joinWithCommasAnd(docked) : "nothing"}`)
     }
