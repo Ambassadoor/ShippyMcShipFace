@@ -4,9 +4,11 @@ import { getShippingShips } from "./database.js";
 export const HaulerList = () => {
     const haulers = getHaulers()
 
+    const sortedHaulers = structuredClone(haulers).sort((a,b) => a.name.localeCompare(b.name))
+
     let haulersHTML = '<h3>Haulers</h3>';
 
-    haulers.forEach(hauler => haulersHTML += `<p class="list_item" data-type="hauler" data-id="${hauler.id}" data-dock="${hauler.dock}">${hauler.name}</p>`)
+    sortedHaulers.forEach(hauler => haulersHTML += `<p class="list_item" data-type="hauler" data-id="${hauler.id}" data-dock="${hauler.dock}">${hauler.name}</p>`)
 
     return haulersHTML
 }

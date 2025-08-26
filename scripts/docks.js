@@ -1,12 +1,15 @@
 import { getDocks } from "./database.js";
 import { getHaulers } from "./database.js";
 
+
 export const DockList = () => {
     const docks = getDocks();
 
+    const sortedDocks = structuredClone(docks).sort((a,b) => a.location.localeCompare(b.location))
+
     let docksHTML = "<h3>Docks</h3>"
 
-    docks.forEach(dock => docksHTML += `<p class="list_item" data-type="dock" data-id="${dock.id}" data-location="${dock.location}">${dock.location} can hold ${dock.volume} million tons of cargo</p>`)
+    sortedDocks.forEach(dock => docksHTML += `<p class="list_item" data-type="dock" data-id="${dock.id}" data-location="${dock.location}">${dock.location} can hold ${dock.volume} million tons of cargo</p>`)
 
     return docksHTML
 }
